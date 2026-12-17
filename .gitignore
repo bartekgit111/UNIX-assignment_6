@@ -1,0 +1,12 @@
+data/**
+models/**
+
+!data/**/
+!models/**/
+!data/**/*.dvc
+!**/.gitkeep
+
+.venv/
+.env
+*.cache
+__pycache__/

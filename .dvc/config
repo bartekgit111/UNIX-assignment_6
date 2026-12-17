@@ -1,0 +1,5 @@
+[core]
+    remote = storage
+['remote "storage"']
+    url = ssh://chudekb@ssh.mini.pw.edu.pl/home/samba/chudekb/dvc_storage
+    user = chudekb
