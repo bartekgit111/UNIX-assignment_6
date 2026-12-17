@@ -1,5 +1,5 @@
 outs:
-- md5: f86b279675faf2df6a6e7d5742f65b28
-  size: 21222
+- md5: 86f3c639f88c03c72616360ddb2effb1
+  size: 20940
   hash: md5
   path: auto_mpg.csv
