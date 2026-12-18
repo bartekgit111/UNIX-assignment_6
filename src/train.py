@@ -13,7 +13,7 @@ y_train = train["mpg"]
 X_test = test.drop(columns=["mpg"])
 y_test = test["mpg"]
 
-model = RandomForestRegressor(n_estimators=100, random_state=42)
+model = RandomForestRegressor(n_estimators=200, random_state=42)
 model.fit(X_train, y_train)
 
 pred = model.predict(X_test)
